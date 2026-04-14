@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bajaj Pulsar | Evolution Unleashed</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">BAJAJ<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#">Motorcycles</a></li>
+            <li><a href="#">Technology</a></li>
+            <li><a href="#">Racing</a></li>
+        </ul>
+        <button class="nav-btn">Pre-book</button>
+    </nav>
+
+    <main class="hero">
+        <!-- Abstract background glows -->
+        <div class="bg-glow glow-blue"></div>
+        <div class="bg-glow glow-red"></div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge">
+                    <span class="pulse"></span> Next Generation
+                </div>
+                <h1 class="hero-title">Untame The<br><span class="gradient-text">Beast Within</span></h1>
+                <p class="hero-desc">Discover the anatomy of the new Bajaj Pulsar. Drag the slider to unveil the raw mechanics hidden beneath the stunning exterior.</p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-val">250<span class="stat-unit">cc</span></span>
+                        <span class="stat-label">Displacement</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-val">24.5<span class="stat-unit">PS</span></span>
+                        <span class="stat-label">Max Power</span>
+                    </div>
+                </div>
+
+                <div class="hero-actions">
+                    <button class="primary-btn">Explore Features <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></button>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="comparison-slider" id="compareSlider" style="--slider-pos: 50%;">
+                    <!-- Bottom Image: Real Bike -->
+                    <img src="bike_real.png" class="image-base" alt="Bajaj Pulsar Actual Render">
+                    
+                    <!-- Top Image: Blueprint -->
+                    <img src="bike_blueprint.png" class="image-overlay" alt="Bajaj Pulsar Blueprint">
+                    
+                    <!-- Range Slider Control -->
+                    <input type="range" min="0" max="100" value="50" class="slider" id="slider" aria-label="Image comparison slider">
+                    
+                    <!-- Custom Handle UI -->
+                    <div class="slider-handle">
+                        <div class="slider-line"></div>
+                        <div class="slider-button">
+                            <svg class="arrow arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                            <svg class="arrow arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-hint">
+                    <span>Blueprint</span>
+                    <span>Real Render</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
